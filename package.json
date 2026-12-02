@@ -1,7 +1,7 @@
 {
   "name": "tabula",
   "private": true,
-  "version": "0.6.14",
+  "version": "0.6.15",
   "type": "module",
   "scripts": {
     "dev": "bun scripts/dev.ts",
@@ -14,7 +14,7 @@
     "format": "oxfmt",
     "format:check": "oxfmt --check",
     "typecheck": "tsc -b",
-    "check": "bun run format:check && bun run lint && bun run typecheck && bun test",
+    "check": "bun run typecheck && bun run lint && bun run format:check && bun run test",
     "token": "bun scripts/token.ts"
   },
   "dependencies": {
